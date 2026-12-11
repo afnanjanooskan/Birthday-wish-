@@ -1,13 +1,13 @@
 
 /* ═══════════════════════════════════════════════════════════
-   Patti BIRTHDAY — main.js
+   Emma BIRTHDAY — main.js
    ═══════════════════════════════════════════════════════════ */
 
 /* ── CONFIG — edit these to personalise ──────────────────── */
 const CONFIG = {
-  name: "Patti",
+  name: "Emma",
 
-  message: `Happy Birthday, Patti! 🎉
+  message: `Happy Birthday, Emma! 🎉
 
 Today, we celebrate you — your energy, your spirit, and everything that makes you who you are.
 
@@ -20,7 +20,7 @@ Happy Birthday! 🥂 This one's for you. 🥂`,
   photos: [
     {
       src: "images/photo1.jpg",
-      caption: "📸 Patti — always in the moment"
+      caption: "📸 Emma — always in the moment"
     },
     {
       src: "images/photo2.jpg",
